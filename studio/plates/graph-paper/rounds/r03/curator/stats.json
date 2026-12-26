@@ -1,0 +1,17 @@
+{
+  "plate": "render",
+  "pens": 2,
+  "strokes": 131,
+  "ink_m": 17.4,
+  "travel_m": 16.6,
+  "on_page": true,
+  "page_used": 0.96,
+  "crowded_mm": 966,
+  "crowded_share": 0.056,
+  "hotspot_mm": 25,
+  "hotspot_at": [
+    172.5,
+    117.5
+  ],
+  "verdict": "FAIL: crowded_share"
+}

@@ -439,6 +439,16 @@ def export_render_data(
             p = str(base / "isoradials.gcode")
             polylines_to_gcode(polylines, p, bed=bed)
             exported.append(p)
+        if polylines:
+            # Paper-safe plate beside the plain export: fitted to the page, ghost hidden where the
+            # disk covers it, pen lifted where lines would stack. The plain files above are unchanged.
+            from .paper import isoradial_plate, write_svg, write_gcode
+            page = (bed.bed_width, bed.bed_height)
+            plate = isoradial_plate(polylines, data.get("kinds"), page=page, margin=bed.margin)
+            if "svg" in formats:
+                exported.append(write_svg(plate, str(base / "isoradials_paper.svg"), page))
+            if "gcode" in formats:
+                exported.append(write_gcode(plate, str(base / "isoradials_paper.gcode")))
 
     elif render_type == "scatter":
         points = data.get("points", [])

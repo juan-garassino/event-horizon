@@ -1,0 +1,17 @@
+{
+  "plate": "render",
+  "pens": 3,
+  "strokes": 4328,
+  "ink_m": 27.4,
+  "travel_m": 56.3,
+  "on_page": true,
+  "page_used": 0.78,
+  "crowded_mm": 0,
+  "crowded_share": 0.0,
+  "hotspot_mm": 44,
+  "hotspot_at": [
+    162.5,
+    102.5
+  ],
+  "verdict": "FAIL: strokes"
+}

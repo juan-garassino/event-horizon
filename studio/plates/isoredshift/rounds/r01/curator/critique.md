@@ -1,0 +1,1 @@
+Round 1 critic: all contours pinch into two knots on the left of the shadow; red lines have chopped gaps near the shadow; outer tips faceted; blue sparse and red crowded; no ghost. Mandates: stop contours 1.5 mm before the knots; equal-area contour levels; fix the mask chopping.
