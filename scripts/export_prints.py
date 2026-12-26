@@ -80,7 +80,7 @@ def export(key: str, out: Path) -> dict:
     shutil.copyfile(src / "render.svg", d / f"{name}.svg")
     im = Image.open(src / "render.png").convert("RGB")
     im.thumbnail((1600, 1600), Image.LANCZOS)
-    im.quantize(128).save(d / f"{name}.png", optimize=True)
+    im.save(d / f"{name}.png", optimize=True)
     files = []
     for i, (colour, strokes) in enumerate(((c, s) for c, s in pens.items() if s), 1):
         text = gcode(strokes)
@@ -103,7 +103,7 @@ def sheet(rows: list[dict], path: Path) -> None:
         x, y = i % n * w, i // n * (h + 30)
         im.paste(Image.open(r["png"]).convert("RGB").resize((w, h), Image.LANCZOS), (x, y + 30))
         d.text((x + 10, y + 6), r["name"], fill="black", font_size=18)
-    im.quantize(256).save(path, optimize=True)
+    im.save(path, optimize=True)
 
 
 def main() -> int:
