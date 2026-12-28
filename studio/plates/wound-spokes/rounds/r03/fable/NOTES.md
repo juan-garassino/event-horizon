@@ -40,7 +40,7 @@ PASS. 2 pens, 34 strokes, 7.4 m of ink, 4.4 m of travel, crowded share 0.0%, hot
 ## Drafts
 - `drafts/v1.png`: eye at ex 0.31. A 1 mm nick in the bottom-right corner.
 - `render.png` (v2): ex 0.318. Final. One revision used.
-Low-resolution scans (other tilts, widths and T) are in /Users/engenious/.claude-tmp/claude-501/s/822905127120/scratchpad/ws_fable_r03/, outside the repo.
+Low-resolution scans (other tilts, widths and T) are in ~/.claude-tmp/claude-501/s/822905127120/scratchpad/ws_fable_r03/, outside the repo.
 
 ## Honest self-score
 Art: hierarchy 8.5, grid and alignment 8, tension 8.5, negative space 7, pen craft 8.5, concept legibility 9, depth 7.5, completeness and cuts 8.5, mass and surprise 9 (average 8.3).

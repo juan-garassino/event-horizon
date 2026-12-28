@@ -3,7 +3,7 @@ export const meta = {
   description: 'Two finishing rounds on nine plates from the latest owner thumbs and notes; Opus designers and critics',
   phases: [{ title: 'Design', detail: 'two Opus designers per plate' }, { title: 'Critique', detail: 'cold critique of each render' }],
 }
-const REPO = '/Users/engenious/Desktop/event-horizon'
+const REPO = '~/Desktop/event-horizon'
 const LINES = ['opus-a', 'opus-b']
 const NROUNDS = 2
 const SAME = '"siii! this BUT BEEEETTER and we are at 90%"'

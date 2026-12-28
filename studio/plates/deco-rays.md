@@ -3,7 +3,7 @@
 **Essence:** A fan of light rays from one source, bent by the hole: exact null geodesics as an Art Deco sunburst with stepped borders and symmetry.
 
 ## Style canon
-ART DECO: read that section of /Users/engenious/Desktop/prompt-plot/promptplot/generative/STYLES.md (read-only) and follow it strictly.
+ART DECO: read that section of ~/Desktop/prompt-plot/promptplot/generative/STYLES.md (read-only) and follow it strictly.
 
 ## Direction
 Hand-composed, like the owner's reference prompt-plot `black_hole_bauhaus` (studio/reference/pp_black_hole_bauhaus.png): a few big placed elements, exact physics as one element among them. Owner: "i think that one is really handmade ... create others on that style and other styles".

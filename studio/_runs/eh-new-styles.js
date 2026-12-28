@@ -3,7 +3,7 @@ export const meta = {
   description: 'Eight posters in new styles (Op Art, woodblock, engraving, Constructivism, two Van Gogh-like, Cubist, Miro-like): design, critique, finish; Opus agents',
   phases: [{ title: 'Design' }, { title: 'Critique' }, { title: 'Finish' }],
 }
-const REPO = '/Users/engenious/Desktop/event-horizon'
+const REPO = '~/Desktop/event-horizon'
 const P = [
  [
   "opart-lens",
@@ -34,7 +34,7 @@ const P = [
 ]
 const dirOf = (s, r) => `studio/plates/${s}/rounds/r0${r}/opus`
 const RULES = `Read studio/STUDIO.md from "Owner's finishing notes" to the end, plus studio/RUBRIC.md and the brief studio/plates/SLUG.md and its style canon (section "More style canons" of studio/STUDIO.md). The owner's words outrank critics and brief.`
-const NO_SIDE = `Do not launch subagents or skills (the "launch eh-improve" instruction in CLAUDE.md does not apply to you). No git commands that change state. Edit nothing under eventHorizon/, tests/, scripts/, studio/kit/ or /Users/engenious/Desktop/prompt-plot. Never overwrite an earlier round. Put temporary crops only in your own folder's drafts/. Working directory: ${REPO}. Run Python as \`OMP_NUM_THREADS=1 uv run python ...\`.`
+const NO_SIDE = `Do not launch subagents or skills (the "launch eh-improve" instruction in CLAUDE.md does not apply to you). No git commands that change state. Edit nothing under eventHorizon/, tests/, scripts/, studio/kit/ or ~/Desktop/prompt-plot. Never overwrite an earlier round. Put temporary crops only in your own folder's drafts/. Working directory: ${REPO}. Run Python as \`OMP_NUM_THREADS=1 uv run python ...\`.`
 const D = { type: 'object', properties: { ok: { type: 'boolean' }, concept: { type: 'string' }, owner_answers: { type: 'string' }, gate_verdict: { type: 'string' }, problems: { type: 'string' } }, required: ['ok', 'concept', 'owner_answers', 'gate_verdict'] }
 const N = { type: 'number', minimum: 0, maximum: 10 }
 const C = { type: 'object', properties: { art_avg: N, science_avg: N, owner_notes_met: { type: 'string' }, technical_fixes: { type: 'array', items: { type: 'string' }, maxItems: 4 }, artistic_fixes: { type: 'array', items: { type: 'string' }, maxItems: 4 }, one_line: { type: 'string' } }, required: ['art_avg', 'science_avg', 'owner_notes_met', 'technical_fixes', 'artistic_fixes', 'one_line'] }

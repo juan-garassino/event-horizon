@@ -3,7 +3,7 @@
 **Essence:** Gravitational time dilation: a grid of identical clock ticks whose spacing is the true factor sqrt(1 - 2M/r) at each radius, strict columns, one huge element.
 
 ## Style canon
-SWISS: read that section of /Users/engenious/Desktop/prompt-plot/promptplot/generative/STYLES.md (read-only) and follow it strictly.
+SWISS: read that section of ~/Desktop/prompt-plot/promptplot/generative/STYLES.md (read-only) and follow it strictly.
 
 ## Direction
 Hand-composed, like the owner's reference prompt-plot `black_hole_bauhaus` (studio/reference/pp_black_hole_bauhaus.png): a few big placed elements, exact physics as one element among them. Owner: "i think that one is really handmade ... create others on that style and other styles".

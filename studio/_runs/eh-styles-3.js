@@ -3,7 +3,7 @@ export const meta = {
   description: 'Style posters round 6 and 7 from the owner review: design, critique, then a finishing pass; Opus agents',
   phases: [{ title: 'Design' }, { title: 'Critique' }, { title: 'Finish' }],
 }
-const REPO = '/Users/engenious/Desktop/event-horizon'
+const REPO = '~/Desktop/event-horizon'
 const P = [
   ['bauhaus-disk', 'Build on r05 (thumbs up: "more more more"). Go further in richness and depth with the same tilted disk. r03 note on the black wedge: "the parallel lines black"; the wedge must stop being a comb of parallel strips.'],
   ['bauhaus-light', 'Build on r05 (up: "great direction but some things make no sense"). Boxes on r05: x229-287 y18-162 mm "parallel?" (the grey arc screen at right) and x4-93 y113-201 mm "is this offsets?" (the lamp at lower left). Rethink both elements so they clearly mean something and are not offset or parallel fills. r04 was rejected.'],
@@ -20,8 +20,8 @@ const P = [
   ['science-poster', 'r04 thumbs up; r05 rejected: "this is going in the right direction but needs to get better as well, I don\'t like the one-line things (unless really thought and meaningful)". Boxes on r05: x162-204 y40-102 mm "why?" (the thin tapering line under the small body) and x59-145 y66-146 mm "why?" (the hole with its split red and grey core). Base: the mass of r04; remove unexplained thin circles and make the hole one clear dark form.'],
 ]
 const dirOf = (s, r) => `studio/plates/${s}/rounds/r0${r}/opus`
-const RULES = `Read studio/STUDIO.md from "Owner's finishing notes" to the end, plus studio/RUBRIC.md and the brief studio/plates/SLUG.md with its style canon in /Users/engenious/Desktop/prompt-plot/promptplot/generative/STYLES.md (read only). The owner's words outrank critics and brief.`
-const NO_SIDE = `Do not launch subagents or skills (the "launch eh-improve" instruction in CLAUDE.md does not apply to you). No git commands that change state. Edit nothing under eventHorizon/, tests/, scripts/, studio/kit/ or /Users/engenious/Desktop/prompt-plot. Never overwrite an earlier round. Put temporary crops only in your own folder's drafts/. Working directory: ${REPO}. Run Python as \`OMP_NUM_THREADS=1 uv run python ...\`.`
+const RULES = `Read studio/STUDIO.md from "Owner's finishing notes" to the end, plus studio/RUBRIC.md and the brief studio/plates/SLUG.md with its style canon in ~/Desktop/prompt-plot/promptplot/generative/STYLES.md (read only). The owner's words outrank critics and brief.`
+const NO_SIDE = `Do not launch subagents or skills (the "launch eh-improve" instruction in CLAUDE.md does not apply to you). No git commands that change state. Edit nothing under eventHorizon/, tests/, scripts/, studio/kit/ or ~/Desktop/prompt-plot. Never overwrite an earlier round. Put temporary crops only in your own folder's drafts/. Working directory: ${REPO}. Run Python as \`OMP_NUM_THREADS=1 uv run python ...\`.`
 const D = { type: 'object', properties: { ok: { type: 'boolean' }, concept: { type: 'string' }, owner_answers: { type: 'string' }, gate_verdict: { type: 'string' }, problems: { type: 'string' } }, required: ['ok', 'concept', 'owner_answers', 'gate_verdict'] }
 const N = { type: 'number', minimum: 0, maximum: 10 }
 const C = { type: 'object', properties: { art_avg: N, science_avg: N, owner_notes_met: { type: 'string' }, technical_fixes: { type: 'array', items: { type: 'string' }, maxItems: 4 }, artistic_fixes: { type: 'array', items: { type: 'string' }, maxItems: 4 }, one_line: { type: 'string' } }, required: ['art_avg', 'science_avg', 'owner_notes_met', 'technical_fixes', 'artistic_fixes', 'one_line'] }

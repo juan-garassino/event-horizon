@@ -3,7 +3,7 @@ export const meta = {
   description: 'The Black Sun with the colours more mixed: design, critique, finish; Opus agents',
   phases: [{ title: 'Design' }, { title: 'Critique' }, { title: 'Finish' }],
 }
-const REPO = '/Users/engenious/Desktop/event-horizon'
+const REPO = '~/Desktop/event-horizon'
 const P = [
  [
   "vangogh-sun",
@@ -15,7 +15,7 @@ const P = [
 ]
 const dirOf = (s, r) => `studio/plates/${s}/rounds/r${String(r).padStart(2, '0')}/opus`
 const rules = s => `Read studio/STUDIO.md, first its section "One continuous field", then "Owner's finishing notes" to the end; then studio/RUBRIC.md, the brief studio/plates/${s}.md with its style canon, and the docstrings of studio/kit/field.py. The owner's words outrank critics and brief. Where rules differ, the newest owner section wins. Look at studio/plates/lensed-sky/rounds/r12/opus-a/render.png: the owner called it amazing, and its line quality is the standard.`
-const NO_SIDE = `Do not launch subagents or skills (the "launch eh-improve" instruction in CLAUDE.md does not apply to you). No git commands that change state. Edit nothing under eventHorizon/, tests/, scripts/, studio/kit/ or /Users/engenious/Desktop/prompt-plot. Never overwrite an earlier round. Put temporary crops only in your own folder's drafts/. Working directory: ${REPO}. Run Python as \`OMP_NUM_THREADS=1 uv run python ...\`.`
+const NO_SIDE = `Do not launch subagents or skills (the "launch eh-improve" instruction in CLAUDE.md does not apply to you). No git commands that change state. Edit nothing under eventHorizon/, tests/, scripts/, studio/kit/ or ~/Desktop/prompt-plot. Never overwrite an earlier round. Put temporary crops only in your own folder's drafts/. Working directory: ${REPO}. Run Python as \`OMP_NUM_THREADS=1 uv run python ...\`.`
 const D = { type: 'object', properties: { ok: { type: 'boolean' }, concept: { type: 'string' }, owner_answers: { type: 'string' }, gate_verdict: { type: 'string' }, crash_ends: { type: 'number' }, problems: { type: 'string' } }, required: ['ok', 'concept', 'owner_answers', 'gate_verdict', 'crash_ends'] }
 const N = { type: 'number', minimum: 0, maximum: 10 }
 const C = { type: 'object', properties: { art_avg: N, science_avg: N, better_than_base: { type: 'string', enum: ['better', 'same', 'worse'] }, owner_notes_met: { type: 'string' }, technical_fixes: { type: 'array', items: { type: 'string' }, maxItems: 4 }, artistic_fixes: { type: 'array', items: { type: 'string' }, maxItems: 4 }, one_line: { type: 'string' } }, required: ['art_avg', 'science_avg', 'better_than_base', 'owner_notes_met', 'technical_fixes', 'artistic_fixes', 'one_line'] }
