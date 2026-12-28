@@ -90,7 +90,7 @@ the code together interactively.
 ## Current status
 - Renders work end to end: `uv run python main.py --mode scatter -N 2000 --no-display` took about
   1 min on CPU (2026-11-11; other modes in README).
-- Tests: `uv sync --extra dev && uv run pytest -q` (83 tests, about 12 s on CPU). pytest only
+- Tests: `uv sync --extra dev && uv run pytest -q` (102 tests, about 15 s on CPU). pytest only
   collects `tests/` (`[tool.pytest.ini_options]` in pyproject); `scripts/dev/` holds exploratory
   scripts, not tests.
 - Covered: characteristic radii (2M, 3M, 6M) and b_c = 3√3 M; the sympy expressions for eq.13 / 15 / 19;
@@ -98,8 +98,9 @@ the code together interactively.
   vectorized vs exact solver agreement; face-on isoradials are circles; b(α) = b(2π − α) symmetry;
   b ∝ M scaling; redshift limits (1/√(1−3M/r) without Doppler, √2 at the ISCO, → 1 far away,
   approaching side blueshifted); Novikov-Thorne flux zero at/inside the ISCO and peaking at r ≈ 9.55M;
-  the `Isoradial` model and the lookup-table particle generator.
-- Not covered yet: rendering/plotting output, Kerr (spin is stubbed), and reference values read off
+  the `Isoradial` model and the lookup-table particle generator; ghost isoradials drawn below the
+  shadow and matching the particle convention, in both handler copies (`tests/test_ghost_isoradials.py`).
+- Not covered yet: rendered pixels and the other modes' plotting output, Kerr (spin is stubbed), and reference values read off
   Luminet's figures (see docs/validation/scientific_validation.md § 3).
 
 ## File structure
@@ -115,6 +116,28 @@ the code together interactively.
   models there are stubs.
 - `eventHorizon/handlers/`, `visualization/`, `api.py` — render modes and the public API; `main.py` is the CLI.
 - `tests/` — pytest suite; `tests/conftest.py` holds the shared eq.13 objective and the quadrature helper.
+
+## Studio (new representations for the pen plotter)
+- `studio/STUDIO.md` has the roles and the loop (curator, expert, translator, two designer lines, cross-model
+  critics, fabrication gate, owner feedback); `studio/RUBRIC.md` is what critics score.
+- `studio/plates/<slug>.md` is a piece's brief; candidates live in `studio/plates/<slug>/rounds/rNN/<line>/`
+  (`piece.py`, `render.svg`, `render.png`, `plate.gcode`, `stats.json`, `NOTES.md`, `critique.md`, and the owner's
+  `feedback.md`). Rounds are never overwritten.
+- `studio/kit/` is the shared kit: `lens.py` (lens map from the tables in `studio/tables/`, flux, page finishing),
+  `gate.py` (paper-safety gate; also reports `crash_ends`, lines that stop against another line at an angle),
+  `field.py` (one continuous field: `level_lines`, `flow_around`, `merge`, `graded_disc`, `soft_fill`), `forms.py`
+  (camera, hidden lines, lettering), `build_table.py`, `examples/`.
+- Commands: `uv run python scripts/studio_render.py <piece.py>`; `uv run python scripts/studio_gallery.py`
+  (http://127.0.0.1:8766, and `/review` for one plate at a time: votes, notes and dragged boxes are saved beside the
+  render as `vote.txt`, `feedback.md`, `marks.json`; `/rank`: one row per piece, dragged into order of preference and saved
+  as `ranking.json` in the piece's folder, best first; `/final`: the owner ticks the versions of the final catalogue, saved as
+  `studio/final.json`; that list, not the votes, is what gets printed).
+- `uv run python scripts/export_prints.py OUT_DIR` collects everything ticked in `studio/final.json` into one print folder (SVG, preview,
+  one G-code file per pen, each read back and compared with its SVG). The owner's set lives in `prompt-plot/prints/event-horizon/`.
+- `studio/_runs/` keeps the Workflow scripts of the owner-driven rounds (one per batch of votes); the owner's
+  standing finishing rules are the last section of `studio/STUDIO.md`.
+- The studio only adds plates; it never changes the existing render modes. A plate becomes a package mode only
+  after the owner votes for it.
 
 ## Branches
 The `lacague` branch is an incomplete OO refactor (stubbed physics) — archived, not

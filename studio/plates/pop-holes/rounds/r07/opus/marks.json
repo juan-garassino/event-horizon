@@ -1,0 +1,35 @@
+{
+ "sheet_mm": [
+  297,
+  210
+ ],
+ "origin": "top-left",
+ "marks": [
+  {
+   "x": 0.5342,
+   "y": 0.3838,
+   "w": 0.088,
+   "h": 0.1127,
+   "note": "trims?",
+   "mm": {
+    "x0": 158.6,
+    "y0": 80.6,
+    "x1": 184.8,
+    "y1": 104.3
+   }
+  },
+  {
+   "x": 0.3324,
+   "y": 0.3779,
+   "w": 0.1676,
+   "h": 0.2078,
+   "note": "is to offset parallel and not with some kind of scalling but satable",
+   "mm": {
+    "x0": 98.7,
+    "y0": 79.4,
+    "x1": 148.5,
+    "y1": 123.0
+   }
+  }
+ ]
+}

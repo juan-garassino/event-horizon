@@ -1,0 +1,25 @@
+{
+ "best_first": true,
+ "order": [
+  "r12/opus-a",
+  "r11/opus-b",
+  "r11/opus-a",
+  "r10/opus-b",
+  "r10/opus-a",
+  "r07/opus-b",
+  "r09/opus-b",
+  "r09/opus-a",
+  "r12/opus-b",
+  "r08/opus-b",
+  "r08/opus-a",
+  "r07/opus-a",
+  "r06/opus",
+  "r06/fable",
+  "r05/opus",
+  "r05/fable",
+  "r04/opus",
+  "r04/fable",
+  "r03/curator",
+  "r02/curator"
+ ]
+}

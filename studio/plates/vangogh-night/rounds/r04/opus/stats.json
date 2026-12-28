@@ -1,0 +1,46 @@
+{
+  "plate": "render",
+  "pens": 3,
+  "strokes": 3973,
+  "ink_m": 34.2,
+  "travel_m": 170.5,
+  "on_page": true,
+  "page_used": 0.93,
+  "crowded_mm": 0,
+  "crowded_share": 0.0,
+  "hotspot_mm": 50,
+  "hotspot_at": [
+    182.5,
+    107.5
+  ],
+  "crash_ends": 27,
+  "open_ends": 7946,
+  "crash_at": [
+    [
+      190.0,
+      110.0,
+      11
+    ],
+    [
+      170.0,
+      110.0,
+      9
+    ],
+    [
+      170.0,
+      130.0,
+      4
+    ],
+    [
+      30.0,
+      30.0,
+      2
+    ],
+    [
+      50.0,
+      30.0,
+      1
+    ]
+  ],
+  "verdict": "FAIL: strokes"
+}

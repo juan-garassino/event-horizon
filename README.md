@@ -284,3 +284,21 @@ pip install numpy scipy matplotlib pandas rich
   *Astronomy and Astrophysics*, 75, 228-235.
 - Page, D. N. & Thorne, K. S. (1974). "Disk-accretion onto a black hole."
   *The Astrophysical Journal*, 191, 499-506.
+
+## Studio: new plotter representations
+
+`studio/` holds a design loop for new line-art plates of the same black hole (lensed graph paper, one-line
+spiral, isoredshift in two pens, lensed sky, and more). Each candidate is a small `piece.py` built on the tested
+physics; `uv run python scripts/studio_render.py <piece.py>` writes an A4 SVG, a high-resolution preview, G-code
+and a paper-safety report, and `uv run python scripts/studio_gallery.py` opens a review page. See
+`studio/STUDIO.md`.
+
+## Pen-plotter studio
+
+`studio/` holds the hand-composed black-hole posters: briefs, every round of each piece, and the shared drawing kit.
+
+```bash
+uv run python scripts/studio_render.py studio/plates/<slug>/rounds/rNN/<line>/piece.py   # SVG, preview, G-code, ink check
+uv run python scripts/studio_gallery.py                                                  # review page; /final ticks the catalogue
+uv run python scripts/export_prints.py OUT_DIR                                           # ticked pieces, one G-code file per pen
+```

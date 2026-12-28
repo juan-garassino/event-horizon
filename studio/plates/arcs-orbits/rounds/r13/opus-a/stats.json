@@ -1,0 +1,46 @@
+{
+  "plate": "render",
+  "pens": 2,
+  "strokes": 70,
+  "ink_m": 2.5,
+  "travel_m": 0.9,
+  "on_page": true,
+  "page_used": 0.15,
+  "crowded_mm": 32,
+  "crowded_share": 0.013,
+  "hotspot_mm": 48,
+  "hotspot_at": [
+    117.5,
+    112.5
+  ],
+  "crash_ends": 26,
+  "open_ends": 36,
+  "crash_at": [
+    [
+      70.0,
+      110.0,
+      5
+    ],
+    [
+      110.0,
+      30.0,
+      5
+    ],
+    [
+      150.0,
+      110.0,
+      5
+    ],
+    [
+      190.0,
+      30.0,
+      2
+    ],
+    [
+      230.0,
+      190.0,
+      2
+    ]
+  ],
+  "verdict": "PASS"
+}
