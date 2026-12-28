@@ -1,0 +1,17 @@
+{
+ "best_first": true,
+ "order": [
+  "r03/fable",
+  "r06/opus-b",
+  "r06/opus-a",
+  "r05/opus-b",
+  "r05/opus-a",
+  "r04/opus-b",
+  "r04/opus-a",
+  "r03/opus",
+  "r02/opus",
+  "r01/opus",
+  "r01/fable",
+  "r02/fable"
+ ]
+}

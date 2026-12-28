@@ -40,3 +40,8 @@ pip-wheel-metadata/
 *.svg
 *.tiff
 *.webp
+
+# Studio: drafts and rendered output (the final prints live in prompt-plot/prints/event-horizon)
+studio/**/drafts/
+studio/**/*.gcode
+studio/**/*.pkl

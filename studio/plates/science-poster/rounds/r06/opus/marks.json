@@ -1,0 +1,22 @@
+{
+ "sheet_mm": [
+  297,
+  210
+ ],
+ "origin": "top-left",
+ "marks": [
+  {
+   "x": 0.1853,
+   "y": 0.1993,
+   "w": 0.1976,
+   "h": 0.3559,
+   "note": "the falling needs to be better shaped",
+   "mm": {
+    "x0": 55.0,
+    "y0": 41.8,
+    "x1": 113.7,
+    "y1": 116.6
+   }
+  }
+ ]
+}

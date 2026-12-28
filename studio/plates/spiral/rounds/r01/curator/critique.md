@@ -1,0 +1,1 @@
+Round 1 critic: left of the shadow the wobble turns into self-crossing petals that overlap neighbouring turns; under the shadow the turns compress into a moire band; the ghost is a near-solid crescent; the thin ring is overdrawn with wedge blobs at its feet. Mandates: cap wobble below half the local turn spacing; thin the ghost to about 8 arcs; draw the ring as a single pass.

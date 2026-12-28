@@ -1,0 +1,20 @@
+{
+ "best_first": true,
+ "order": [
+  "r14/opus",
+  "r12/opus",
+  "r07/opus",
+  "r06/opus",
+  "r04/opus",
+  "r03/opus",
+  "r13/opus-b",
+  "r13/opus-a",
+  "r11/opus",
+  "r10/opus",
+  "r09/opus",
+  "r08/opus",
+  "r05/opus",
+  "r02/opus",
+  "r01/opus"
+ ]
+}

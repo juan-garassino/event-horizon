@@ -166,6 +166,7 @@ class IsoradialHandler(VisualizationHandler):
             )
 
         all_polylines: List[List[Tuple[float, float]]] = []
+        ghost_count = 0
 
         # --- Direct isoradials (image_order=0, solid white) ---
         for radius in radii:
@@ -188,7 +189,7 @@ class IsoradialHandler(VisualizationHandler):
             except Exception:
                 continue
 
-        # --- Ghost isoradials (image_order=1, dashed, Y-flipped) ---
+        # --- Ghost isoradials (image_order=1, dashed) ---
         if show_ghost:
             for radius in radii:
                 try:
@@ -198,9 +199,12 @@ class IsoradialHandler(VisualizationHandler):
                     )
                     if len(impact_params) > 3:
                         x = [b * np.cos(a - np.pi / 2) for b, a in zip(impact_params, valid_angles)]
-                        y = [-b * np.sin(a - np.pi / 2) for b, a in zip(impact_params, valid_angles)]
+                        # No Y negation: the n=1 solver already turns alpha by pi, so the ghost
+                        # lands below the shadow, where the particle renderers draw it.
+                        y = [b * np.sin(a - np.pi / 2) for b, a in zip(impact_params, valid_angles)]
 
                         all_polylines.append(list(zip(x, y)))
+                        ghost_count += 1
 
                         ax.plot(x, y, color='white', alpha=0.4, linewidth=0.8, linestyle='--')
                 except Exception:
@@ -214,7 +218,8 @@ class IsoradialHandler(VisualizationHandler):
         ax.plot(shadow_x, shadow_y, color='gray', alpha=0.3, linewidth=0.6, linestyle=':')
 
         # Store for plotter export
-        self.export_data = {"polylines": all_polylines}
+        kinds = ["direct"] * (len(all_polylines) - ghost_count) + ["ghost"] * ghost_count
+        self.export_data = {"polylines": all_polylines, "kinds": kinds}
 
         if self.params.get('show_title', True):
             ax.set_title('Isoradial Curves', color='white')
